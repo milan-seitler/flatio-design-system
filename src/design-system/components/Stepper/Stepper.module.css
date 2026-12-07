@@ -1,0 +1,15 @@
+.field { display: grid; gap: var(--space-4); min-width: 0; width: 100%; container: stepper-field / inline-size; }
+.label { color: var(--color-text-primary); font: 700 var(--font-size-16)/1.5rem var(--font-family); }
+.stepper { display: flex; align-items: center; gap: var(--space-12); min-width: 136px; height: 36px; }
+.compact, .responsive { width: 136px; }
+.full { width: 100%; }
+@container stepper-field (max-width: 320px) {
+  .responsive { width: 100%; }
+}
+.value { flex: 1; text-align: center; color: var(--color-text-primary); font: 400 var(--font-size-16)/1.5rem var(--font-family); }
+.button { flex: 0 0 36px; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--color-border-control); border-radius: 50%; background: var(--color-surface-card); color: var(--color-text-primary); cursor: pointer; transition: background-color var(--motion-duration-fast) var(--motion-easing-standard); }
+.button:hover:not(:disabled) { background: var(--color-background-neutral-hover); }
+.button:active:not(:disabled) { background: var(--color-background-neutral-pressed); }
+.button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.button:disabled { opacity: .3; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }

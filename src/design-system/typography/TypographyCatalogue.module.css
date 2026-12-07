@@ -1,0 +1,7 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: var(--space-16); }
+.tile { min-width: 0; padding: var(--space-16); border: 1px solid var(--color-border-subtle); border-radius: var(--radius-8); }
+.tile code { display: block; overflow-wrap: anywhere; }
+.metrics { display: block; margin-top: var(--space-4); color: var(--color-text-secondary); }
+.preview { margin: var(--space-16) 0 0; }
+
+.relative { font-size: var(--font-size-12); }

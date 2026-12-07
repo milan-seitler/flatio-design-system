@@ -1,0 +1,11 @@
+/* Shared text recipes and weight modifiers. */
+.title1, .title2, .textExtraSmall, .textSmall, .textNormal, .textLarge { letter-spacing: 0; text-transform: none; }
+.title1 { font: 700 var(--font-size-26)/2rem var(--font-family); }
+.title2 { font: 700 var(--font-size-22)/1.75rem var(--font-family); }
+.textExtraSmall { font: 400 var(--font-size-12)/1rem var(--font-family); }
+.textSmall { font: 400 var(--font-size-14)/1.25rem var(--font-family); }
+.textNormal { font: 400 var(--font-size-16)/1.5rem var(--font-family); }
+.textLarge { font: 400 var(--font-size-18)/1.5rem var(--font-family); }
+.demibold { font-weight: 600; }
+.bold { font-weight: 700; }
+.underline { font-weight: 600; text-decoration: underline; }

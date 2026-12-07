@@ -1,0 +1,26 @@
+/* Component-specific recipes; shared roles remain in semantic.css. */
+:root, [data-theme="light"] {
+--button-primary-background-disabled:color-mix(in srgb,var(--core-color-teal-500) 60%,var(--core-color-teal-100));
+--button-primary-text-disabled:var(--core-color-neutral-700);
+--button-secondary-background-disabled:var(--core-color-neutral-700);
+--button-secondary-text-disabled:var(--core-color-neutral-200);
+--button-danger-background-disabled:linear-gradient(90deg,color-mix(in srgb,#db0100 55%,white),color-mix(in srgb,#ad0100 55%,white));
+--button-danger-text-disabled:var(--core-color-neutral-10);
+--button-secondary-background-hover:linear-gradient(90deg,var(--core-color-neutral-600),var(--core-color-neutral-700));
+--button-primary-background-default:var(--core-color-teal-400);
+--button-primary-background-hover:var(--core-color-teal-300);
+--button-danger-background-default:linear-gradient(90deg,#db0100 0%,#ad0100 100%);
+--button-danger-background-hover:linear-gradient(90deg,#bd0100 0%,#800100 100%);
+--button-primary-background-pressed:var(--core-color-teal-500);
+--button-secondary-background-pressed:linear-gradient(90deg,#454545,#2d2d2d);
+--button-danger-background-pressed:linear-gradient(90deg,#aa0100 0%,#730100 100%);
+}
+
+[data-theme="dark"] {
+--button-primary-background-disabled:color-mix(in srgb,var(--core-color-teal-500) 60%,var(--core-color-teal-100));
+--button-primary-text-disabled:var(--core-color-neutral-700);
+--button-secondary-background-disabled:var(--core-color-neutral-700);
+--button-secondary-text-disabled:var(--core-color-neutral-200);
+--button-danger-background-disabled:linear-gradient(90deg,var(--core-color-red-600),var(--core-color-red-700));
+--button-danger-text-disabled:var(--core-color-neutral-10);
+}

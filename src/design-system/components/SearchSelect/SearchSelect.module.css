@@ -1,0 +1,82 @@
+.root { min-width: 0; }
+.searchInput { padding-inline-end: var(--space-40); }
+
+.prefix {
+  display: flex;
+  align-self: stretch;
+}
+.prefixTrigger {
+  inline-size: 108px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: 0 var(--space-8) 0 var(--space-12);
+  border: 0;
+  border-start-start-radius: var(--radius-10);
+  border-end-start-radius: var(--radius-10);
+  background: transparent;
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.prefixTrigger > :last-child { margin-inline-start: auto; flex-shrink: 0; }
+.prefixLeading { display: flex; align-items: center; margin-inline-end: var(--space-2); }
+.prefixTrigger:focus-visible { outline-offset: -4px; }
+.prefixTrigger:disabled { cursor: not-allowed; }
+
+.popup {
+  position: fixed;
+  inset: auto;
+  inset-block-start: anchor(end);
+  inset-inline-start: anchor(start);
+  margin: var(--space-4) 0;
+  inline-size: anchor-size(width);
+  max-inline-size: calc(100vw - var(--space-32));
+  position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline, --search-select-centered, --search-select-centered flip-block;
+  position-visibility: anchors-visible;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-12);
+  background: var(--color-surface-card);
+  color: var(--color-text-primary);
+  box-shadow: var(--elevation-raised);
+}
+@position-try --search-select-centered {
+  inset-inline: 0;
+  margin-inline: auto;
+}
+.popup[data-prefix='true'] { inline-size: min(320px, calc(100vw - var(--space-32))); }
+.popupSearch {
+  height: 40px;
+  margin-block-end: var(--space-4);
+}
+.popupSearch input { padding-inline: var(--space-12); }
+.options {
+  position: relative;
+  max-height: min(16rem, 40dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.options > li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: 40px;
+  padding: var(--space-6) var(--space-12);
+  border-radius: var(--radius-8);
+  cursor: pointer;
+}
+.options > li[aria-selected='true'] { background: var(--color-background-selected); }
+.options > li:is([data-active='true'], :hover) { background: var(--color-background-neutral-hover); }
+.options > li[aria-selected='true'][data-active='true'] { background: var(--color-background-selected); }
+.optionDetail {
+  margin-inline-start: auto;
+  white-space: nowrap;
+}
+.optionDetail, .empty { color: var(--color-text-secondary); }
+.empty { padding: var(--space-8) var(--space-12); }

@@ -1,0 +1,11 @@
+.link { color: var(--color-text-primary); font: 600 var(--font-size-16)/1.5rem var(--font-family); text-decoration: underline; text-decoration-color: currentColor; transition: text-decoration-color var(--motion-duration-fast) var(--motion-easing-standard); }
+.withIcon { display: inline-flex; align-items: center; gap: var(--space-4); }
+.brand { color: var(--color-link-default); }
+.normal { font-size: var(--font-size-14); line-height: 1.25rem; }
+.large { font-size: var(--font-size-18); line-height: 1.5rem; }
+.link:hover { text-decoration-color: transparent; }
+.link:focus-visible { border-radius: var(--radius-4); outline: 2px solid var(--color-focus); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .link { transition: none; } }
+button.link { border: 0; padding: 0; background: transparent; text-align: left; cursor: pointer; }
+button.link:disabled { color: var(--color-text-secondary); cursor: not-allowed; }
+button.link:disabled:hover { text-decoration-color: currentColor; }

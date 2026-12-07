@@ -1,0 +1,97 @@
+/* Default light theme; set data-theme="dark" on the root or a preview wrapper. */
+:root, [data-theme="light"] {
+--color-surface-canvas:var(--core-color-neutral-10);
+--color-surface-card:var(--core-color-neutral-10);
+--color-surface-subtle:var(--core-color-neutral-100);
+--color-text-primary:var(--core-color-neutral-900);
+--color-text-secondary:var(--core-color-neutral-600);
+--color-text-helper:var(--core-color-neutral-500);
+--color-text-placeholder:var(--core-color-neutral-500);
+--color-text-disabled:var(--core-color-neutral-500);
+--color-text-inverse:var(--core-color-neutral-10);
+--color-text-on-brand:var(--core-color-neutral-900);
+--color-surface-inverse:var(--core-color-neutral-900);
+--color-border-brand:var(--core-color-teal-500);
+--color-border-subtle:var(--core-color-neutral-200);
+--color-border-control:var(--core-color-neutral-300);
+--color-border-active:var(--core-color-blue-500);
+--color-border-hover:var(--core-color-neutral-600);
+--color-border-pressed:var(--core-color-neutral-600);
+--color-focus:var(--core-color-neutral-900);
+--color-link-default:var(--core-color-teal-800);
+--color-link-hover:var(--core-color-teal-900);
+--color-background-neutral-hover:var(--core-color-neutral-100);
+--color-background-neutral-pressed:var(--core-color-neutral-200);
+--color-background-disabled:var(--core-color-neutral-100);
+--color-background-selected:var(--core-color-neutral-200);
+--color-text-selected:var(--core-color-neutral-900);
+--color-border-selected:var(--core-color-neutral-600);
+/* Solid badges keep the same high-contrast colour pairs in both themes. */
+--color-badge-brand-background:var(--core-color-teal-500);
+--color-badge-brand-text:var(--core-color-neutral-900);
+--color-badge-brand-subtle-background:var(--core-color-teal-100);
+--color-badge-brand-subtle-text:var(--core-color-teal-800);
+--color-badge-danger-background:var(--core-color-red-500);
+--color-badge-danger-text:var(--core-color-neutral-10);
+--color-success-surface:var(--core-color-green-100);
+--color-success-text:var(--core-color-green-600);
+--color-success-border:var(--core-color-green-500);
+--color-warning-surface:var(--core-color-orange-100);
+--color-warning-text:var(--core-color-orange-700);
+--color-warning-border:var(--core-color-orange-500);
+--color-danger-surface:var(--core-color-red-100);
+--color-danger-text:var(--core-color-red-500);
+--color-danger-border:var(--core-color-red-500);
+--color-info-surface:var(--core-color-blue-100);
+--color-info-text:var(--core-color-blue-600);
+--color-info-border:var(--core-color-blue-500);
+--elevation-flat:none;
+--elevation-subtle:0 1px 3px rgb(0 0 0 / 10%),0 1px 2px rgb(0 0 0 / 8%);
+--elevation-raised:0 4px 24px rgb(0 0 0 / 6%),0 4px 12px rgb(0 0 0 / 8%),0 0 2px rgb(0 0 0 / 12%);
+}
+
+
+[data-theme="dark"] {
+--color-badge-brand-subtle-background:var(--core-color-teal-900);
+--color-badge-brand-subtle-text:var(--core-color-teal-100);
+--color-surface-canvas:var(--core-color-neutral-900);
+--color-surface-card:var(--core-color-neutral-900);
+--color-surface-subtle:var(--core-color-neutral-800);
+--color-text-primary:var(--core-color-neutral-100);
+--color-text-secondary:var(--core-color-neutral-300);
+--color-text-helper:var(--core-color-neutral-400);
+--color-text-placeholder:var(--core-color-neutral-400);
+--color-text-disabled:var(--core-color-neutral-400);
+--color-text-inverse:var(--core-color-neutral-900);
+--color-text-on-brand:var(--core-color-neutral-900);
+--color-surface-inverse:var(--core-color-teal-10);
+--color-border-brand:var(--core-color-teal-500);
+--color-border-subtle:var(--core-color-neutral-700);
+--color-border-control:var(--core-color-neutral-400);
+--color-border-active:var(--core-color-blue-300);
+--color-border-hover:var(--core-color-neutral-300);
+--color-border-pressed:var(--core-color-neutral-300);
+--color-focus:var(--core-color-neutral-100);
+--color-link-default:var(--core-color-teal-300);
+--color-link-hover:var(--core-color-teal-200);
+--color-background-neutral-hover:var(--core-color-neutral-700);
+--color-background-neutral-pressed:var(--core-color-neutral-800);
+--color-background-disabled:var(--core-color-neutral-800);
+--color-background-selected:var(--core-color-neutral-700);
+--color-text-selected:var(--core-color-neutral-10);
+--color-border-selected:var(--core-color-neutral-300);
+--color-success-surface:var(--core-color-green-900);
+--color-success-text:var(--core-color-green-200);
+--color-success-border:var(--core-color-green-300);
+--color-warning-surface:var(--core-color-orange-900);
+--color-warning-text:var(--core-color-orange-200);
+--color-warning-border:var(--core-color-orange-300);
+--color-danger-surface:var(--core-color-red-900);
+--color-danger-text:var(--core-color-red-200);
+--color-danger-border:var(--core-color-red-300);
+--color-info-surface:var(--core-color-blue-900);
+--color-info-text:var(--core-color-blue-200);
+--color-info-border:var(--core-color-blue-300);
+--elevation-subtle:0 0 2px rgb(0 0 0 / 28%),0 1px 3px rgb(0 0 0 / 24%),0 1px 2px rgb(0 0 0 / 16%);
+--elevation-raised:0 4px 24px rgb(0 0 0 / 24%),0 4px 12px rgb(0 0 0 / 32%),0 0 2px rgb(0 0 0 / 40%);
+}

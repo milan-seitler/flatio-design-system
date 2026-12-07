@@ -1,0 +1,5 @@
+.scroll { overflow-x: auto; }
+.scroll:focus-visible { border-radius: var(--radius-4); outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.table { border-collapse: collapse; text-align: left; }
+.table th, .table td { padding: var(--space-16); border-bottom: 1px solid var(--color-border-subtle); white-space: nowrap; }
+.table th { font-weight: 600; }

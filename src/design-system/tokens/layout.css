@@ -1,0 +1,16 @@
+/* Content widths exclude navigation and outer page gutters. */
+:root {
+  --layout-content-max: 1140px;
+  --layout-content-narrow: 720px;
+  --layout-content-wide: 1320px;
+  --layout-sidebar-width: 280px;
+  --layout-column-gap: 32px;
+  --layout-page-gutter: 16px;
+}
+/* Bootstrap md and xl thresholds; CSS variables cannot be used in media conditions. */
+@media (min-width: 768px) {
+  :root { --layout-page-gutter: 24px; }
+}
+@media (min-width: 1200px) {
+  :root { --layout-page-gutter: 32px; }
+}

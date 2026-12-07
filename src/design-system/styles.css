@@ -1,0 +1,17 @@
+@import './tokens/core.css';
+@import './tokens/semantic.css';
+@import './tokens/components.css';
+@import './tokens/layout.css';
+
+html { font-size: 100%; }
+* { box-sizing: border-box; }
+:root, [data-theme="light"] { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+body { margin: 0; background: var(--color-surface-canvas); color: var(--color-text-primary); font: 400 var(--font-size-16)/1.5rem var(--font-family); }
+button, input, select, textarea { font: inherit; }
+
+:where(a:focus-visible, button:focus-visible, summary:focus-visible) {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: var(--radius-4);
+}

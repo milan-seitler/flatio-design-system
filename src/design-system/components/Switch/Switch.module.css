@@ -1,0 +1,13 @@
+.switch { display: flex; align-items: center; gap: var(--space-12); min-height: 44px; color: var(--color-text-primary); font: 400 var(--font-size-16)/1.5rem var(--font-family); cursor: pointer; }
+.control { position: relative; display: flex; align-items: center; flex: 0 0 52px; width: 52px; height: 44px; }
+.input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
+.track { display: block; width: 52px; height: 28px; padding: var(--space-4); border-radius: 28px; background: var(--color-border-control); transition: background-color var(--motion-duration-normal) var(--motion-easing-standard); pointer-events: none; }
+.thumb { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--color-surface-card); transform: translateX(0); transition: transform var(--motion-duration-normal) var(--motion-easing-standard); }
+.input:checked + .track { background: var(--color-surface-inverse); }
+.input:checked + .track .thumb { transform: translateX(24px); }
+.input:focus-visible + .track { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.glyph { width: 11.111px; height: 11.111px; border-radius: 2.5px; opacity: .2; background: var(--color-text-primary); }
+.label { min-width: 0; }
+.switch:has(.input:disabled) { cursor: not-allowed; color: var(--color-text-disabled); }
+.input:disabled + .track { opacity: .5; }
+@media (prefers-reduced-motion: reduce) { .track, .thumb { transition: none; } }

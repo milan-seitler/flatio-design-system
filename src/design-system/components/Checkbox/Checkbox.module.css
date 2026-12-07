@@ -1,0 +1,14 @@
+.checkbox { display: flex; align-items: flex-start; gap: var(--space-8); color: var(--color-text-primary); font: 400 var(--font-size-16)/1.5rem var(--font-family); cursor: pointer; }
+.control { position: relative; display: block; flex: 0 0 24px; width: 24px; height: 24px; }
+.input { appearance: none; display: block; width: 24px; height: 24px; margin: 0; border: 1px solid var(--color-border-control); border-radius: var(--radius-6); background: var(--color-surface-card); cursor: inherit; transition: border-color var(--motion-duration-fast) var(--motion-easing-standard), background-color var(--motion-duration-fast) var(--motion-easing-standard); }
+.input:checked { background: var(--color-surface-inverse); border-color: var(--color-surface-inverse); }
+.checkbox:hover .input:not(:disabled):not(:focus-visible) { border-color: var(--color-border-hover); }
+.input:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.check { position: absolute; inset: 0; display: grid; place-items: center; color: var(--color-text-inverse); pointer-events: none; opacity: 0; transition: opacity var(--motion-duration-fast) var(--motion-easing-standard); }
+.input:checked + .check { opacity: 1; }
+.label { min-width: 0; }
+.checkbox:has(.input:disabled) { cursor: not-allowed; color: var(--color-text-disabled); }
+.input:disabled { opacity: .5; }
+.input:disabled:checked + .check { opacity: .5; }
+
+@media (prefers-reduced-motion: reduce) { .input, .check { transition: none; } }
